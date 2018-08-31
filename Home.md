@@ -1,6 +1,8 @@
 # Singularity Playground
 This wiki covers the basics of how to use a _singularity container_. What's _singularity_ (in a sense of the subject software)? What's a _container_? Those questions are where we start below :) For full documentation, [read official documentation](https://www.sylabs.io/docs/). This wiki page is meant to be shorter and more efficient to learn our use in [DeepLearnPhysics](http://www.deeplearnphysics.org).
 
+You don't really need to read what's in below of this page. Go read the [requirements]() and [getting started](). Those should be enough for you to run a program. Soon or later you probably want to start building your container, and we discuss that [here]().
+
 ## What's _singularity_?
 If you google it, likely you find its meaning as the no-return point where A.I. surpass human (yay!), a point where the math requires you to take a college senior level real analysis course. In this context, it means a particular _container_ software technology started by a team of developers at the Lawrence Berkeley National Lab (LBNL). You can read the [wikipedia page](https://en.wikipedia.org/wiki/Singularity_(software)) about it. We don't dig any further here. 
 
