@@ -13,7 +13,7 @@ I give my descriptions later. But if you want to learn from a better source, her
 
 **Lengthy description**: a container is a unit of software designed to be portable onto various computing platforms. When we write a program, it depends on more basic (and often many) libraries. In order to execute this program, all dependent libraries need to be provided together. Otherwise this program cannot be run on a different platform. A container addresses this issue by defining all collections of basic libraries as a portable unit.
 
-**In short**: a container ships/provides a whole operating system *except for* the kernel. 
+**In short**: a container ships/provides a whole operating system *except for* the kernel to execute your program. 
 
 ## What differentiate a container from VM?
 The last point is a key that differs a container from a _virtual machine_. While running a virtual machine (VM) requires running an independent operating system's kernel per instance, a container can use the host platform's kernel. This reduces much of resource usage per a running container instance (and hence a burden on the host platform).
