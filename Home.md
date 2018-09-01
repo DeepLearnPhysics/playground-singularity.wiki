@@ -18,4 +18,4 @@ I give my descriptions later. But if you want to learn from a better source, her
 **In short**: a container ships/provides a whole operating system *except for* the kernel to execute your program. 
 
 ## What differentiate a container from VM?
-The last point is a key that differs a container from a _virtual machine_. While running a virtual machine (VM) requires running an independent operating system's kernel per instance, a container can use the host platform's kernel. This reduces much of resource usage per a running container instance (and hence a burden on the host platform).
+The last point is a key that differs a container from a _virtual machine_. While running a virtual machine (VM) requires running an independent operating system's kernel per instance, a container can use the host platform's kernel. This reduces much of resource usage per a running container instance (and hence a burden on the host platform). The idea is that, "hey, to run your python script, I don't need to be running kernel..." ;)
